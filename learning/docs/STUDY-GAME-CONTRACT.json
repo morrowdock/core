@@ -1,6 +1,6 @@
 {
   "format": "morrowdock-study-game-contract-v3",
-  "status": "offline proposal; integration disabled",
+  "status": "Offline proposal. Integration is disabled and requires independent review before activation.",
   "ruleVersion": "study-game-rules-v3.1",
   "entryPoint": "study_game_domain.evaluate(request, *, authority=None)",
   "inputFormat": "morrowdock-study-game-input-v1",
@@ -32,7 +32,7 @@
   "decisions": ["skills with attained candidateStage + needsReview/openRepairs", "retired previewAwards", "practiceXp", "levels", "missions", "challenge", "returnPlan", "weeklyGoal"],
   "explanationFields": ["ruleVersion", "scope", "reasons", "sourceAttemptRevisions", "dataNeeded"],
   "trustBoundary": "VerificationAuthority is injected outside request JSON from trusted immutable independent records. Exact check/extent/outcome/revision/taxonomy bindings are required. User verification labels, method labels and keySource strings never establish verification. Authoritative keys can have source_verified attestations; generated keys need generated_independently_checked attestations. Types are not authentication; a future adapter must own construction and authenticate provenance. No raw course bank or learner work is needed.",
-  "currentPracticeContractCompatibility": "No direct adapter. Owner self-check remains self-check; current mastery/retention stays not_established and xpAwarded stays 0. Missing future provenance prevents activation.",
+  "currentPracticeContractCompatibility": "No direct adapter. Owner self-check remains self-check; current mastery/retention stays not_established and xpAwarded stays 0. Activation requires authenticated provenance, which is missing.",
   "exampleInput": {
     "format": "morrowdock-study-game-input-v1",
     "asOf": "2030-06-01T12:00:00Z",
