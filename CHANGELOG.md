@@ -13,4 +13,5 @@ recorded from the 2026-11-02 history at [7092e64](https://github.com/morrowdock/
 
 ### Changed
 
+- Reworded README, CONTRIBUTING, CODE_OF_CONDUCT, THIRD-PARTY and the study-game contract status as present-tense facts; removed forward-looking plans.
 - Set hello@morrowdock.app as the public security contact (2026-11-11, PR #2).

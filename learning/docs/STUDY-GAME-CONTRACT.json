@@ -1,6 +1,6 @@
 {
   "format": "morrowdock-study-game-contract-v3",
-  "status": "offline proposal; integration disabled pending independent review",
+  "status": "offline proposal; integration disabled",
   "ruleVersion": "study-game-rules-v3.1",
   "entryPoint": "study_game_domain.evaluate(request, *, authority=None)",
   "inputFormat": "morrowdock-study-game-input-v1",
